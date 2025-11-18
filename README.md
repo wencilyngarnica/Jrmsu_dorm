@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # jrmsu_dormitory
 
 A new Flutter project.
@@ -25,3 +26,7 @@ d-----        11/17/2025   9:14 PM                jrmsu_dormitory
 
 PS C:\git\jrmsu_dormitory\jrmsu_dormitory> flutter pub get
   comand-    cd C:\git\jrmsu_dormitory\jrmsu_dormitory
+=======
+# Jrmsu_dorm
+boarding_house_system
+>>>>>>> 5cf67056f8c399f18ee991f8a10fe9219cf85d6f
